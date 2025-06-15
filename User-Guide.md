@@ -8,8 +8,6 @@ This guide provides a step-by-step walkthrough on how to use the **Ohm Finder** 
 
 This is the main control section where you define your target requirements.
 
-![Input Parameters Section](https://placehold.co/600x150/f0f2f6/333333?text=Input+Parameters+UI)
-
 ### Step 1: Enter Target Resistance
 
 In the `Target Resistance` text box, enter the resistance value you want to achieve. The application supports standard engineering notations.
@@ -39,8 +37,6 @@ Once you have set your parameters, click the **`Find Combinations`** button to s
 ## 2. Understanding the Results
 
 After the calculation is complete, the results are displayed in two main tabs: **Series** and **Parallel**.
-
-![Results Section](https://placehold.co/600x400/f0f2f6/333333?text=Results+Section+UI)
 
 ### Results Tabs
 
