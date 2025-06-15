@@ -44,7 +44,7 @@ Follow these steps to get the project up and running.
 #### Step 1: Clone the Repository
 Open your terminal, navigate to the directory where you want to store the project, and run the following command:
 ```bash
-git clone [https://github.com/rohamshahmoradi/Ohm-Finder.git](https://github.com/rohamshahmoradi/Ohm-Finder.git)
+git clone https://github.com/rohamshahmoradi/Ohm-Finder.git
 cd Ohm-Finder
 ```
 
